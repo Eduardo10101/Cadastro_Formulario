@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário</title>
+
+    <link rel="stylesheet" href="./css/main.css" />
+    <script src="./js/pages/login.js" defer></script>
+
+    <!-- LINK ICONES DO BOXICONS -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <div class="container">
+        <div class="form__box login">
+          <form action="">
+            <h1>Login</h1>
+            <div class="input__box">
+              <input type="text" name="" id="" placeholder="Username" />
+              <i class="bx bxs-user"></i>
+            </div>
+            <div class="input__box">
+              <input type="text" name="" id="" placeholder="Password" />
+              <p class="msg-erro"></p>
+              <i class="bx bxs-lock-alt"></i>
+            </div>
+            <div class="forgot__link"><a href="">Forgot password?</a></div>
+            <button class="btn">Login</button>
+            <p>Or login with social platforms</p>
+            <div class="social__icons">
+              <a href=""><i class="bx bxl-google"></i></a>
+              <a href=""><i class="bx bxl-facebook"></i></a>
+              <a href=""><i class="bx bxl-github"></i></a>
+              <a href=""><i class="bx bxl-linkedin"></i></a>
+            </div>
+          </form>
+        </div>
+
+        <div class="form__box register">
+          <form id="formulario" action="">
+            <h1>Registration</h1>
+            <div class="input__box">
+              <input type="text" name="" id="nome" placeholder="Username" />
+              <p class="msg-erro"></p>
+              <i class="bx bxs-user"></i>
+            </div>
+            <div class="input__box">
+              <input type="email" name="" id="email" placeholder="E-mail" />
+              <p class="msg-erro"></p>
+              <i class="bx bxs-envelope"></i>
+            </div>
+            <div class="input__box">
+              <input type="password" name="" id="senha" placeholder="Password" />
+              <p class="msg-erro"></p>
+              <i class="bx bxs-lock-alt"></i>
+            </div>
+            <div class="input__box">
+              <input type="password" name="" id="senhaConfirmar" placeholder="Confirm password" />
+              <p class="msg-erro"></p>
+              <i class="bx bxs-lock-alt"></i>
+            </div>
+            <div class="input__box">
+              <input type="number" name="" id="idade" placeholder="Idade" />
+              <p class="msg-erro"></p>
+              <i class="bx bxs-calendar"></i>
+            </div>
+            <div class="input__box">
+              <input type="text" name="" id="cpf" placeholder="CPF" />
+              <p class="msg-erro"></p>
+              <i class="bx bxs-id-card"></i>
+            </div>
+            <span class="msgError"></span>
+            <button type="submit" class="btn">Register</button>
+            <p>Or register with social platforms</p>
+            <div class="social__icons">
+              <a href=""><i class="bx bxl-google"></i></a>
+              <a href=""><i class="bx bxl-facebook"></i></a>
+              <a href=""><i class="bx bxl-github"></i></a>
+              <a href=""><i class="bx bxl-linkedin"></i></a>
+            </div>
+          </form>
+        </div>
+
+        <div class="toggle__box">
+          <div class="toggle__panel toggle__left">
+            <h1>Hello, Welcome</h1>
+            <p>Don't have an account?</p>
+            <button class="btn register__btn">Register</button>
+          </div>
+          <div class="toggle__panel toggle__right">
+            <h1>Welcome Back!</h1>
+            <p>Already have an account?</p>
+            <button class="btn login__btn">Login</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
